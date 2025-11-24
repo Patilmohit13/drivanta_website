@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Drivanta Agro Foods</title>
+  <meta name="description" content="About Drivanta Agro Foods — founder Ashok Raman Patil and the mission to empower tribal farmers in Satpuda range." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand" aria-label="Drivanta Agro Foods">
+        <div class="logo-badge">D</div>
+        <div>
+          <div style="font-size:0.95rem">Drivanta</div>
+          <div style="font-size:0.78rem;color:var(--muted)">Agro Foods</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="cta" href="contact.html">Get Wholesale Quote</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" role="dialog" aria-modal="true">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div class="brand">
+          <div class="logo-badge">D</div>
+          <div style="font-size:0.95rem">Drivanta Agro Foods</div>
+        </div>
+        <button class="mobile-close" aria-label="Close menu" style="background:none;border:0;font-size:20px">✕</button>
+      </div>
+
+      <a href="index.html" class="mobile-close">Home</a>
+      <a href="products.html" class="mobile-close">Products</a>
+      <a href="about.html" class="mobile-close">About</a>
+      <a href="contact.html" class="mobile-close">Contact</a>
+      <a class="cta mobile-cta" href="contact.html">Get Wholesale Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container about-hero reveal">
+      <div>
+        <h1>Our Story</h1>
+        <p class="small">From Borale village in the Satpuda range, Drivanta Agro Foods was founded with a mission: to bring tribal agriculture to global markets using modern dehydration technology while preserving traditional livelihoods.</p>
+
+        <h3 style="margin-top:18px">Founder — Ashok Raman Patil</h3>
+        <p class="small">Ashok returned to his native Nandurbar after years in tech and supply chain management. Combining modern process controls and empathy for local communities, he built a supply chain that directly benefits tribal farmers — ensuring fairer pricing, training on agronomy and post-harvest handling, and predictable off-take.</p>
+      </div>
+
+      <div>
+        <figure style="border-radius:12px;overflow:hidden;box-shadow:var(--elev)">
+          <img src="https://source.unsplash.com/800x600/?farmer,village,india" alt="Founder and farmers">
+        </figure>
+      </div>
+    </section>
+
+    <section class="container reveal" style="padding-bottom:40px">
+      <h2>Why Satpuda &amp; Borale?</h2>
+      <p class="small">The Satpuda range provides ideal climatic conditions for growing onions, garlic and select vegetables used in our dehydrated products. Borale — a small village with deep agricultural knowledge — became the natural base for Drivanta's operations.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px">
+        <div class="card">
+          <h4>Community First</h4>
+          <p class="small">We invest in farmer training, seed selection and post-harvest support to raise quality at the source.</p>
+        </div>
+        <div class="card">
+          <h4>Quality Systems</h4>
+          <p class="small">Hygienic drying and packing, batch traceability and testing for export standards.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Drivanta Agro Foods</h4>
+        <p class="small">Rooted in Nature. Driven by Quality.</p>
+        <div class="socials" aria-hidden="true">
+          <span>IG</span><span>FB</span><span>LI</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <nav>
+          <a href="products.html" style="display:block;margin:6px 0;color:white">Products</a>
+          <a href="about.html" style="display:block;margin:6px 0;color:white">About</a>
+          <a href="contact.html" style="display:block;margin:6px 0;color:white">Contact</a>
+        </nav>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p class="small">Borale, Nandurbar</p>
+        <p style="margin:6px 0">📞 +91 7709092656</p>
+        <p style="margin:6px 0">✉️ contact@drivantaagro.in</p>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding-top:18px;color:rgba(255,255,255,0.9);font-size:0.95rem">
+      © <span id="year3"></span> Drivanta Agro Foods — Rooted in Nature. Driven by Quality.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>

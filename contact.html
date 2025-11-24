@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Drivanta Agro Foods</title>
+  <meta name="description" content="Contact Drivanta Agro Foods — enquiries for samples, wholesale and export." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand" aria-label="Drivanta Agro Foods">
+        <div class="logo-badge">D</div>
+        <div>
+          <div style="font-size:0.95rem">Drivanta</div>
+          <div style="font-size:0.78rem;color:var(--muted)">Agro Foods</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="cta" href="contact.html">Get Wholesale Quote</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" role="dialog" aria-modal="true">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div class="brand">
+          <div class="logo-badge">D</div>
+          <div style="font-size:0.95rem">Drivanta Agro Foods</div>
+        </div>
+        <button class="mobile-close" aria-label="Close menu" style="background:none;border:0;font-size:20px">✕</button>
+      </div>
+
+      <a href="index.html" class="mobile-close">Home</a>
+      <a href="products.html" class="mobile-close">Products</a>
+      <a href="about.html" class="mobile-close">About</a>
+      <a href="contact.html" class="mobile-close">Contact</a>
+      <a class="cta mobile-cta" href="contact.html">Get Wholesale Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container contact-grid">
+      <div class="form-card reveal">
+        <h2>Contact Sales</h2>
+        <p class="small">For bulk enquiries, samples and export queries — please fill the form below.</p>
+
+        <form class="js-contact" id="contactForm" aria-label="Contact form">
+          <div class="form-row">
+            <div style="flex:1;min-width:160px">
+              <label class="small">Name</label>
+              <input type="text" name="name" required placeholder="Your full name">
+            </div>
+            <div style="flex:1;min-width:160px">
+              <label class="small">Company Name</label>
+              <input type="text" name="company" placeholder="Company / Co-op name">
+            </div>
+          </div>
+
+          <div class="form-row" style="margin-top:12px">
+            <div style="flex:1;min-width:160px">
+              <label class="small">Email</label>
+              <input type="email" name="email" required placeholder="email@company.com">
+            </div>
+            <div style="flex:1;min-width:160px">
+              <label class="small">Phone</label>
+              <input type="tel" name="phone" placeholder="+91 7709092656">
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <label class="small">Product Interest</label>
+            <select name="product">
+              <option>Dehydrated Red Onion Flakes</option>
+              <option>Dehydrated White Onion Powder</option>
+              <option>Dehydrated Garlic Cloves</option>
+              <option>Dried Tomato Powder</option>
+              <option>Other / Custom</option>
+            </select>
+          </div>
+
+          <div style="margin-top:12px">
+            <label class="small">Message</label>
+            <textarea name="message" placeholder="Tell us about your requirements (volumes, specs, destination)"></textarea>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:12px;align-items:center">
+            <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+            <div class="submit-note small">We'll respond within 48 hours.</div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="reveal">
+        <div class="card">
+          <h4>Contact Details</h4>
+          <p class="small">Borale, Nandurbar</p>
+          <p style="margin:6px 0">📞 +91 7709092656</p>
+          <p style="margin:6px 0">✉️ contact@drivantaagro.in</p>
+
+          <h4 style="margin-top:14px">Business Hours</h4>
+          <p class="small">Mon – Sat: 9:00 AM – 6:00 PM</p>
+
+          <h4 style="margin-top:14px">Map</h4>
+          <div style="border-radius:10px;overflow:hidden;margin-top:8px;height:220px;background:#eee;display:grid;place-items:center">
+            <!-- Placeholder for Google Map -->
+            <span class="small">Google Map Placeholder</span>
+            <img src="https://source.unsplash.com/600x300/?village,india" alt="Map area" style="position:absolute;opacity:0.04">
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Drivanta Agro Foods</h4>
+        <p class="small">Rooted in Nature. Driven by Quality.</p>
+        <div class="socials" aria-hidden="true">
+          <span>IG</span><span>FB</span><span>LI</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <nav>
+          <a href="products.html" style="display:block;margin:6px 0;color:white">Products</a>
+          <a href="about.html" style="display:block;margin:6px 0;color:white">About</a>
+          <a href="contact.html" style="display:block;margin:6px 0;color:white">Contact</a>
+        </nav>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p class="small">Borale, Nandurbar</p>
+        <p style="margin:6px 0">📞 +91 7709092656</p>
+        <p style="margin:6px 0">✉️ contact@drivantaagro.in</p>
+      </div>
+    </div>
+
+    <div style="text-align:center;padding-top:18px;color:rgba(255,255,255,0.9);font-size:0.95rem">
+      © <span id="year4"></span> Drivanta Agro Foods — Rooted in Nature. Driven by Quality.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>
